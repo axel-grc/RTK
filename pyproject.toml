@@ -37,7 +37,7 @@ classifiers = [
 ]
 requires-python = ">=3.10"
 dependencies = [
-    "itk == 5.4.*",
+    "itk == 6.0.*",
     # Loads the CUDA libraries of the packages built with CUDA.
     "cuda-pathfinder >= 1.3.4, == 1.*",
 ]

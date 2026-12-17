@@ -3,8 +3,8 @@ name: 'Package RTK with CUDA'
 on: [push,pull_request]
 
 env:
-  itk-wheel-tag: 'v5.4.8'
-  itk-python-package-tag: 'release-5.4'
+  itk-wheel-tag: 'v6.0rc01'
+  itk-python-package-tag: 'main'
   itk-python-package-org: 'InsightSoftwareConsortium'
   itk-module-deps: "RTKConsortium/ITKCudaCommon@main"
 
